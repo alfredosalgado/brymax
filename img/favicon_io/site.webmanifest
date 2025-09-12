@@ -1,0 +1,24 @@
+{
+    "name": "Brymax SPA - Soluciones Sanitarias Profesionales",
+    "short_name": "Brymax SPA",
+    "description": "Empresa familiar con más de 8 años de experiencia en proyectos sanitarios, mantención de agua potable y alcantarillado.",
+    "icons": [
+        {
+            "src": "/img/favicon_io/android-chrome-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "/img/favicon_io/android-chrome-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ],
+    "theme_color": "#1e3a8a",
+    "background_color": "#ffffff",
+    "display": "standalone",
+    "start_url": "/",
+    "scope": "/",
+    "lang": "es",
+    "orientation": "portrait-primary"
+}
